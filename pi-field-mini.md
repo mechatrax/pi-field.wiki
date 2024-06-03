@@ -98,4 +98,4 @@ UART 信号線の RX の接続先を設定します。
 ## 6. マニュアル↲
 
 Pi-field Mini のマニュアル一覧は次のリンク先から参照できます。  
-[Pi-field Mini マニュアル一覧](../tree/main/manual-mini)↲
+[Pi-field Mini マニュアル一覧](../tree/main/manual-mini)

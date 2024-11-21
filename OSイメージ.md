@@ -9,8 +9,6 @@ OS には Raspberry Pi OS (Raspbian) を採用し、Pi-field の動作に必要�
 * ファイアウォールに ufw を使用しています  
 標準で 4GPi の受信ポートをブロックしています。  
 
-* 標準で WiFi を無効化しています  
-
 ## ダウンロード
 OS のイメージファイルは次のリンク先からダウンロードできます。  
 https://mechatrax.com/data/pi-field/

@@ -95,7 +95,7 @@ UART 信号線の TX の接続先を設定します。
 UART 信号線の RX の接続先を設定します。  
 基板上の UART IC または Raspberry Pi の GPIO15 が選択できます。  
 
-## 6. マニュアル↲
+## 6. マニュアル
 
 Pi-field Mini のマニュアル一覧は次のリンク先から参照できます。  
 [Pi-field Mini マニュアル一覧](../tree/main/manual-mini)
